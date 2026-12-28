@@ -14,7 +14,7 @@ jobs:
         with:
           persist-credentials: false
       - name: CodeSpell
-        uses: codespell-project/actions-codespell@7a64013caa0f0380e61c5d9c66b25d82b3ae6f18
+        uses: codespell-project/actions-codespell@766731a2052c06c7b75e16f00028f102bb0e3922
         with:
           check_filenames: true
           check_hidden: true
